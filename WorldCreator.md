@@ -5,5 +5,7 @@ This project will eventually evolve into a playable game within 10 years or so. 
 At the moment I do not accept any changes to the repository in case you came accross this by accident.
 
 [General idea]()
+
 [World creation idea]()
+
 [Philosophy]()
