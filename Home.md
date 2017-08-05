@@ -6,6 +6,6 @@ At the moment I do not accept any changes to the repository in case you came acc
 
 [General idea](https://github.com/Thomas-De-Praetere/WorldCreator.wiki.git)
 
-[World creation idea]()
+World creation idea
 
-[Philosophy]()
+[Philosophy](https://github.com/Thomas-De-Praetere/WorldCreator.wiki.git)
