@@ -6,6 +6,8 @@ At the moment I do not accept any changes to the repository in case you came acc
 
 [General idea](General-idea)
 
+[Game Play](Game-Play)
+
 World creation idea
 
 [Philosophy](Philosophy)
